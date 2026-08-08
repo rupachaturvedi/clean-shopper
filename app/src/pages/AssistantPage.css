@@ -1,0 +1,142 @@
+.eyebrow {
+  font-size: 12.5px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin: 0 0 12px;
+}
+
+.assistant-page {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.assistant-status {
+  color: var(--text-muted);
+  font-size: 14.5px;
+  padding: 8px 0;
+}
+.assistant-status--error {
+  color: var(--mustard);
+  font-weight: 600;
+}
+
+.assistant-header {
+  padding: 32px 32px 16px;
+  max-width: 720px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.assistant-title {
+  font-family: 'Fraunces', serif;
+  font-weight: 600;
+  font-size: 24px;
+  margin: 0;
+}
+
+.assistant-shell {
+  flex: 1;
+  min-height: 0;
+  max-width: 720px;
+  margin: 0 auto;
+  width: 100%;
+  padding: 0 32px 24px;
+  display: flex;
+  flex-direction: column;
+}
+
+.assistant-thread {
+  flex: 1;
+  overflow-y: auto;
+  padding: 8px 0 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* ---- Chat bubbles ---- */
+
+.chat-msg {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+.chat-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--accent);
+  margin-top: 10px;
+  flex-shrink: 0;
+}
+.chat-dot--uncertain {
+  background: var(--mustard);
+}
+
+.chat-bubble {
+  background: var(--surface);
+  border: 1px solid var(--sand-line);
+  border-radius: 14px;
+  padding: 14px 16px;
+  font-size: 14.5px;
+  line-height: 1.55;
+  max-width: 480px;
+}
+
+.chat-bubble--user {
+  background: transparent;
+  border: none;
+  padding: 6px 0 6px 21px;
+  color: var(--text);
+  align-self: flex-end;
+  margin-left: auto;
+  max-width: 420px;
+  text-align: right;
+}
+
+.chat-bubble--uncertain {
+  border: 1.5px dashed var(--mustard);
+  background: var(--mustard-wash);
+  color: var(--text);
+}
+
+.assistant-reasoning {
+  margin: 0 0 14px;
+}
+
+.assistant-card-wrap {
+  max-width: 420px;
+}
+
+.assistant-confirmation {
+  margin: 10px 0 0;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--sage);
+}
+
+/* ---- Composer ---- */
+
+.assistant-composer {
+  display: flex;
+  gap: 10px;
+  padding-top: 16px;
+  border-top: 1px solid var(--sand-line);
+}
+.assistant-composer input {
+  flex: 1;
+  font-family: 'Karla', sans-serif;
+  font-size: 14.5px;
+  padding: 12px 18px;
+  border-radius: 999px;
+  border: 1px solid var(--sand-line);
+  background: var(--surface);
+  color: var(--text);
+}
+.assistant-composer input::placeholder { color: var(--text-muted); }
+.assistant-composer button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}

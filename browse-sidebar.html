@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Clean Shopper — Browse (Filter sidebar)</title>
+<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/product-card.css">
+<link rel="stylesheet" href="assets/browse.css">
+</head>
+<body class="browse-body">
+
+  <header class="browse-header">
+    <p class="eyebrow">Clean Shopper &middot; Browse &middot; Layout 1</p>
+    <h1 class="browse-title">Find something clean</h1>
+    <div class="browse-search">
+      <label class="visually-hidden" for="q">Search products</label>
+      <input type="text" id="q" placeholder="Search dish soap, detergent, hand soap…">
+    </div>
+  </header>
+
+  <div class="browse-shell browse-with-sidebar">
+
+    <aside class="filter-panel" aria-label="Filters">
+      <div class="filter-group">
+        <p class="filter-heading">Avoiding</p>
+        <div class="filter-chip-row">
+          <button type="button" class="filter-chip" aria-pressed="true">Synthetic fragrance</button>
+          <button type="button" class="filter-chip" aria-pressed="false">Parabens</button>
+          <button type="button" class="filter-chip" aria-pressed="false">Phthalates</button>
+        </div>
+      </div>
+      <div class="filter-group">
+        <p class="filter-heading">Certifications</p>
+        <div class="filter-check-row">
+          <label><input type="checkbox" checked> EWG Verified</label>
+          <label><input type="checkbox"> USDA Organic</label>
+          <label><input type="checkbox"> B Corp</label>
+        </div>
+      </div>
+      <div class="filter-group">
+        <p class="filter-heading">Category</p>
+        <div class="filter-check-row">
+          <label><input type="checkbox" checked> All categories</label>
+        </div>
+      </div>
+    </aside>
+
+    <div class="product-grid">
+
+      <article class="pc">
+        <div class="pc__image" aria-hidden="true">
+          <span class="badge badge-verified pc__badge">✓ Verified</span>
+          Product photo
+        </div>
+        <div class="pc__body">
+          <p class="pc__category">Dish Soap</p>
+          <h2 class="pc__name">Meadow &amp; Root Dish Soap</h2>
+          <p class="pc__price">$8.50</p>
+          <p class="pc__note">Unscented, plant-based surfactants</p>
+          <div class="pc__footer">
+            <button type="button" class="btn btn-primary pc__cta">Add to cart</button>
+            <button type="button" class="pc__save">Save</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="pc">
+        <div class="pc__image" aria-hidden="true">
+          <span class="badge badge-verified pc__badge">✓ Verified</span>
+          Product photo
+        </div>
+        <div class="pc__body">
+          <p class="pc__category">All-Purpose</p>
+          <h2 class="pc__name">Bright Clean All-Purpose Cleaner</h2>
+          <p class="pc__price">$9.25</p>
+          <p class="pc__note">Citrus, plant-based</p>
+          <div class="pc__footer">
+            <button type="button" class="btn btn-primary pc__cta">Add to cart</button>
+            <button type="button" class="pc__save">Save</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="pc">
+        <div class="pc__image" aria-hidden="true">
+          <span class="badge badge-caution pc__badge">⚠ Caution</span>
+          Product photo
+        </div>
+        <div class="pc__body">
+          <p class="pc__category">Laundry</p>
+          <h2 class="pc__name">Home &amp; Root Laundry Detergent</h2>
+          <p class="pc__price">$14.00</p>
+          <p class="pc__note pc__note--caution">Contains a fragrance additive you're avoiding</p>
+          <div class="pc__footer">
+            <button type="button" class="btn btn-primary pc__cta">Add to cart</button>
+            <button type="button" class="pc__save">Save</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="pc">
+        <div class="pc__image" aria-hidden="true">
+          <span class="badge badge-verified pc__badge">✓ Verified</span>
+          Product photo
+        </div>
+        <div class="pc__body">
+          <p class="pc__category">Glass &amp; Surface</p>
+          <h2 class="pc__name">Clearwater Glass Cleaner</h2>
+          <p class="pc__price">$6.75</p>
+          <p class="pc__note">Ammonia-free</p>
+          <div class="pc__footer">
+            <button type="button" class="btn btn-primary pc__cta">Add to cart</button>
+            <button type="button" class="pc__save">Save</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="pc">
+        <div class="pc__image" aria-hidden="true">
+          <span class="badge badge-verified pc__badge">✓ Verified</span>
+          Product photo
+        </div>
+        <div class="pc__body">
+          <p class="pc__category">Personal Care</p>
+          <h2 class="pc__name">Sundrop Hand Soap</h2>
+          <p class="pc__price">$7.00</p>
+          <p class="pc__note">Unscented, refillable</p>
+          <div class="pc__footer">
+            <button type="button" class="btn btn-primary pc__cta">Add to cart</button>
+            <button type="button" class="pc__save">Save</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="pc">
+        <div class="pc__image" aria-hidden="true">
+          <span class="badge badge-caution pc__badge">⚠ Caution</span>
+          Product photo
+        </div>
+        <div class="pc__body">
+          <p class="pc__category">Floor Care</p>
+          <h2 class="pc__name">Pine &amp; Pearl Floor Cleaner</h2>
+          <p class="pc__price">$11.50</p>
+          <p class="pc__note pc__note--caution">Contains a synthetic fragrance</p>
+          <div class="pc__footer">
+            <button type="button" class="btn btn-primary pc__cta">Add to cart</button>
+            <button type="button" class="pc__save">Save</button>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+
+  <script>
+    document.querySelectorAll('.filter-chip').forEach(function (chip) {
+      chip.addEventListener('click', function () {
+        this.setAttribute('aria-pressed', String(this.getAttribute('aria-pressed') !== 'true'));
+      });
+    });
+  </script>
+</body>
+</html>

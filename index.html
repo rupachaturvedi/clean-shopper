@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Clean Shopper — Product Card</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <main class="stage">
+    <p class="eyebrow">Clean Shopper &middot; Product card component</p>
+
+    <article class="product-card">
+      <div class="product-card__image" aria-hidden="true">Product photo</div>
+
+      <div class="product-card__badges">
+        <span class="badge badge-verified">✓ EWG Verified</span>
+      </div>
+
+      <h2 class="product-card__name">Meadow &amp; Root Dish Soap</h2>
+      <p class="product-card__meta">Unscented &middot; Plant-based surfactants</p>
+      <p class="product-card__price">$8.50</p>
+
+      <div class="product-card__actions">
+        <button type="button" class="btn btn-primary">Add to cart</button>
+        <button type="button" class="btn-icon" aria-pressed="false" aria-label="Save Meadow & Root Dish Soap to preferences">
+          ♡
+        </button>
+      </div>
+    </article>
+  </main>
+
+  <script>
+    document.querySelector('.btn-icon').addEventListener('click', function () {
+      var pressed = this.getAttribute('aria-pressed') === 'true';
+      this.setAttribute('aria-pressed', String(!pressed));
+      this.textContent = pressed ? '♡' : '♥';
+      this.setAttribute(
+        'aria-label',
+        (pressed ? 'Save ' : 'Remove ') + 'Meadow & Root Dish Soap ' + (pressed ? 'to preferences' : 'from preferences')
+      );
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Clean Shopper — Browse (Dense list)</title>
+<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/product-card.css">
+<link rel="stylesheet" href="assets/browse.css">
+</head>
+<body class="browse-body">
+
+  <header class="browse-header">
+    <p class="eyebrow">Clean Shopper &middot; Browse &middot; Layout 3</p>
+    <h1 class="browse-title">Find something clean</h1>
+    <div class="browse-search">
+      <label class="visually-hidden" for="q">Search products</label>
+      <input type="text" id="q" placeholder="Search dish soap, detergent, hand soap…">
+    </div>
+  </header>
+
+  <div class="browse-shell">
+
+    <div class="sort-bar">
+      <p class="sort-bar__count">6 products</p>
+      <div>
+        <label class="visually-hidden" for="sort">Sort by</label>
+        <select id="sort" class="sort-bar__select">
+          <option>Recommended</option>
+          <option>Price: low to high</option>
+          <option>Price: high to low</option>
+        </select>
+      </div>
+    </div>
+
+    <ul class="product-list">
+
+      <li class="product-row">
+        <div class="product-row__image" aria-hidden="true">Photo</div>
+        <div class="product-row__body">
+          <div class="product-row__top">
+            <p class="product-row__name">Meadow &amp; Root Dish Soap</p>
+          </div>
+          <p class="product-row__meta"><span class="check" aria-hidden="true">✓</span> EWG Verified &middot; Dish Soap</p>
+        </div>
+        <p class="product-row__price">$8.50</p>
+        <div class="product-row__actions">
+          <button type="button" class="row-icon-btn row-icon-btn--add" aria-label="Add Meadow & Root Dish Soap to cart">+</button>
+          <button type="button" class="row-icon-btn" aria-pressed="false" aria-label="Save Meadow & Root Dish Soap to preferences">♡</button>
+        </div>
+      </li>
+
+      <li class="product-row">
+        <div class="product-row__image" aria-hidden="true">Photo</div>
+        <div class="product-row__body">
+          <div class="product-row__top">
+            <p class="product-row__name">Bright Clean All-Purpose Cleaner</p>
+          </div>
+          <p class="product-row__meta"><span class="check" aria-hidden="true">✓</span> EWG Verified &middot; All-Purpose</p>
+        </div>
+        <p class="product-row__price">$9.25</p>
+        <div class="product-row__actions">
+          <button type="button" class="row-icon-btn row-icon-btn--add" aria-label="Add Bright Clean All-Purpose Cleaner to cart">+</button>
+          <button type="button" class="row-icon-btn" aria-pressed="false" aria-label="Save Bright Clean All-Purpose Cleaner to preferences">♡</button>
+        </div>
+      </li>
+
+      <li class="product-row">
+        <div class="product-row__image" aria-hidden="true">Photo</div>
+        <div class="product-row__body">
+          <div class="product-row__top">
+            <p class="product-row__name">Home &amp; Root Laundry Detergent</p>
+          </div>
+          <p class="product-row__meta"><span class="caution" aria-hidden="true">⚠</span> Contains an ingredient you're avoiding &middot; Laundry</p>
+        </div>
+        <p class="product-row__price">$14.00</p>
+        <div class="product-row__actions">
+          <button type="button" class="row-icon-btn row-icon-btn--add" aria-label="Add Home & Root Laundry Detergent to cart">+</button>
+          <button type="button" class="row-icon-btn" aria-pressed="false" aria-label="Save Home & Root Laundry Detergent to preferences">♡</button>
+        </div>
+      </li>
+
+      <li class="product-row">
+        <div class="product-row__image" aria-hidden="true">Photo</div>
+        <div class="product-row__body">
+          <div class="product-row__top">
+            <p class="product-row__name">Clearwater Glass Cleaner</p>
+          </div>
+          <p class="product-row__meta"><span class="check" aria-hidden="true">✓</span> EWG Verified &middot; Glass &amp; Surface</p>
+        </div>
+        <p class="product-row__price">$6.75</p>
+        <div class="product-row__actions">
+          <button type="button" class="row-icon-btn row-icon-btn--add" aria-label="Add Clearwater Glass Cleaner to cart">+</button>
+          <button type="button" class="row-icon-btn" aria-pressed="false" aria-label="Save Clearwater Glass Cleaner to preferences">♡</button>
+        </div>
+      </li>
+
+      <li class="product-row">
+        <div class="product-row__image" aria-hidden="true">Photo</div>
+        <div class="product-row__body">
+          <div class="product-row__top">
+            <p class="product-row__name">Sundrop Hand Soap</p>
+          </div>
+          <p class="product-row__meta"><span class="check" aria-hidden="true">✓</span> EWG Verified &middot; Personal Care</p>
+        </div>
+        <p class="product-row__price">$7.00</p>
+        <div class="product-row__actions">
+          <button type="button" class="row-icon-btn row-icon-btn--add" aria-label="Add Sundrop Hand Soap to cart">+</button>
+          <button type="button" class="row-icon-btn" aria-pressed="false" aria-label="Save Sundrop Hand Soap to preferences">♡</button>
+        </div>
+      </li>
+
+      <li class="product-row">
+        <div class="product-row__image" aria-hidden="true">Photo</div>
+        <div class="product-row__body">
+          <div class="product-row__top">
+            <p class="product-row__name">Pine &amp; Pearl Floor Cleaner</p>
+          </div>
+          <p class="product-row__meta"><span class="caution" aria-hidden="true">⚠</span> Contains a synthetic fragrance &middot; Floor Care</p>
+        </div>
+        <p class="product-row__price">$11.50</p>
+        <div class="product-row__actions">
+          <button type="button" class="row-icon-btn row-icon-btn--add" aria-label="Add Pine & Pearl Floor Cleaner to cart">+</button>
+          <button type="button" class="row-icon-btn" aria-pressed="false" aria-label="Save Pine & Pearl Floor Cleaner to preferences">♡</button>
+        </div>
+      </li>
+
+    </ul>
+  </div>
+
+  <script>
+    document.querySelectorAll('[aria-pressed]').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var pressed = this.getAttribute('aria-pressed') === 'true';
+        this.setAttribute('aria-pressed', String(!pressed));
+        this.textContent = pressed ? '♡' : '♥';
+      });
+    });
+  </script>
+</body>
+</html>

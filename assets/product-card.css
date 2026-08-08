@@ -1,0 +1,196 @@
+/* The chosen direction from the variant review: badge lives on the photo,
+   two equal-weight CTAs (Add to cart leads, Save follows). */
+
+.pc {
+  background: var(--bg);
+  border: 1px solid var(--surface-line);
+  border-radius: 16px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.pc__image {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  background: var(--surface);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-muted);
+  font-size: 13px;
+}
+
+.pc__badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  box-shadow: 0 1px 3px rgba(46, 38, 32, 0.14);
+}
+
+.pc__body {
+  padding: 20px 22px 22px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.pc__category {
+  font-size: 12px;
+  color: var(--text-muted);
+  margin: 0 0 4px;
+}
+
+.pc__name {
+  font-family: 'Fraunces', serif;
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 1.25;
+  margin: 0 0 6px;
+}
+
+.pc__price {
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--accent-deep);
+  margin: 0 0 10px;
+}
+
+.pc__note {
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--text-muted);
+  margin: 0 0 18px;
+}
+
+.pc__footer {
+  display: flex;
+  gap: 10px;
+  margin-top: auto;
+}
+
+.pc__cta {
+  flex: 1;
+}
+
+.pc__save {
+  font-family: 'Karla', sans-serif;
+  font-weight: 600;
+  font-size: 14px;
+  padding: 10px 18px;
+  border-radius: 999px;
+  border: 1px solid var(--sand-line-strong);
+  background: var(--bg);
+  color: var(--text);
+  cursor: pointer;
+}
+.pc__save:hover { border-color: var(--accent); color: var(--accent-deep); }
+.pc__save:focus-visible { outline: 2px solid var(--accent-deep); outline-offset: 2px; }
+
+/* Caution variant: swaps the photo badge and adds a flagged-ingredient note */
+.pc__note--caution {
+  color: var(--mustard);
+  font-weight: 600;
+}
+
+
+/* ==================================================
+   Compact card — chosen for the AI assistant surface.
+   Leading square photo, price up top near the name, tags as a
+   dotted list instead of pills (a chat/results rail is narrower
+   and denser than a browse grid, so pills would crowd it).
+   ================================================== */
+
+.pc-compact {
+  display: flex;
+  align-items: stretch;
+  background: var(--bg);
+  border: 1px solid var(--surface-line);
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.pc-compact__image {
+  width: 128px;
+  flex-shrink: 0;
+  background: var(--surface);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-muted);
+  font-size: 12.5px;
+}
+
+.pc-compact__body {
+  flex: 1;
+  min-width: 0;
+  padding: 16px 18px;
+  display: flex;
+  flex-direction: column;
+}
+
+.pc-compact__top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.pc-compact__category {
+  font-size: 12px;
+  color: var(--text-muted);
+  margin: 0 0 2px;
+}
+
+.pc-compact__name {
+  font-family: 'Fraunces', serif;
+  font-weight: 500;
+  font-size: 17px;
+  line-height: 1.25;
+  margin: 0;
+}
+
+.pc-compact__price {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text);
+  white-space: nowrap;
+}
+
+.pc-compact__tags {
+  list-style: none;
+  margin: 0 0 14px;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 14px;
+}
+.pc-compact__tags li {
+  font-size: 12.5px;
+  color: var(--text-muted);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.pc-compact__dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+.pc-compact__dot--verified { background: var(--sage); }
+.pc-compact__dot--caution { background: var(--mustard); }
+.pc-compact__dot--neutral { background: var(--sand-line-strong); }
+
+.pc-compact__footer {
+  margin-top: auto;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.pc-compact__cta {
+  flex: 1;
+  padding: 8px 16px;
+  font-size: 13.5px;
+}

@@ -1,0 +1,199 @@
+@font-face {
+  font-family: 'Fraunces';
+  font-weight: 500 600;
+  font-style: normal;
+  font-display: swap;
+  src: url("fonts/fraunces.woff2") format('woff2');
+}
+@font-face {
+  font-family: 'Karla';
+  font-weight: 400 600;
+  font-style: normal;
+  font-display: swap;
+  src: url("fonts/karla.woff2") format('woff2');
+}
+
+:root {
+  /* brand-strength swatches */
+  --clay: #B85C3E;
+  --clay-deep: #8C4530;
+  --terracotta-wash: #F0D4C4;
+  --cream: #FAF6F0;
+  --sand: #F0E8DD;
+  --sand-line: #E4D8C8;
+  /* stronger line for boundaries that ARE the only way to perceive an interactive
+     control's shape (e.g. an icon button with no fill difference from its
+     background) — WCAG 1.4.11 non-text contrast, 3:1 minimum. --sand-line is
+     fine for decorative content grouping (e.g. the outer card) but too faint here. */
+  --sand-line-strong: #A38260;
+  --charcoal: #2E2620;
+
+  /* text-safe variants (WCAG AA verified against sand/wash backgrounds — see accessibility-check) */
+  --taupe: #6B5F53;
+  --sage: #456039;
+  --sage-wash: #E4EADD;
+  --mustard: #7F5D20;
+  --mustard-wash: #F5E9D2;
+
+  --bg: var(--cream);
+  --surface: var(--sand);
+  --surface-line: var(--sand-line);
+  --text: var(--charcoal);
+  --text-muted: var(--taupe);
+  --accent: var(--clay);
+  --accent-deep: var(--clay-deep);
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  color-scheme: light;
+  margin: 0;
+  min-height: 100%;
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Karla', -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  padding: 48px 24px;
+  display: flex;
+  justify-content: center;
+}
+
+.stage {
+  width: 100%;
+  max-width: 380px;
+}
+
+.eyebrow {
+  font-size: 12.5px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin: 0 0 20px;
+}
+
+/* ---- Product card ---- */
+
+.product-card {
+  background: var(--bg);
+  border: 1px solid var(--surface-line);
+  border-radius: 16px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.product-card__image {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  border-radius: 12px;
+  background: var(--surface);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-muted);
+  font-size: 13px;
+  margin-bottom: 14px;
+}
+
+.product-card__badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 4px 11px;
+  border-radius: 999px;
+  line-height: 1.4;
+}
+.badge-verified { background: var(--sage-wash); color: var(--sage); }
+.badge-caution { background: var(--mustard-wash); color: var(--mustard); }
+
+.product-card__name {
+  font-family: 'Fraunces', serif;
+  font-weight: 500;
+  font-size: 19px;
+  line-height: 1.3;
+  margin: 0 0 6px;
+}
+
+.product-card__meta {
+  font-size: 13.5px;
+  color: var(--text-muted);
+  line-height: 1.5;
+  margin: 0 0 4px;
+}
+
+.product-card__price {
+  font-size: 14.5px;
+  font-weight: 600;
+  color: var(--text);
+  margin: 4px 0 16px;
+}
+
+.product-card__actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Karla', sans-serif;
+  font-weight: 600;
+  font-size: 14px;
+  padding: 10px 20px;
+  border-radius: 999px;
+  border: none;
+  cursor: pointer;
+  flex: 1;
+}
+.btn-primary { background: var(--accent); color: #fff; }
+.btn-primary:hover { background: var(--accent-deep); }
+
+.btn-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 999px;
+  border: 1px solid var(--sand-line-strong);
+  background: var(--bg);
+  color: var(--text-muted);
+  cursor: pointer;
+  font-size: 16px;
+  flex-shrink: 0;
+}
+.btn-icon:hover { color: var(--accent-deep); border-color: var(--accent); }
+.btn-icon[aria-pressed="true"] { color: var(--accent-deep); border-color: var(--accent); background: var(--terracotta-wash); }
+
+a:focus-visible,
+.btn:focus-visible,
+.btn-icon:focus-visible {
+  outline: 2px solid var(--accent-deep);
+  outline-offset: 2px;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px; height: 1px;
+  padding: 0; margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}

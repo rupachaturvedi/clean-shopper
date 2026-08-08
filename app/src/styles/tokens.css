@@ -1,0 +1,44 @@
+@font-face {
+  font-family: 'Fraunces';
+  font-weight: 500 600;
+  font-style: normal;
+  font-display: swap;
+  src: url('/fonts/fraunces.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Karla';
+  font-weight: 400 600;
+  font-style: normal;
+  font-display: swap;
+  src: url('/fonts/karla.woff2') format('woff2');
+}
+
+:root {
+  /* brand-strength swatches */
+  --clay: #B85C3E;
+  --clay-deep: #8C4530;
+  --terracotta-wash: #F0D4C4;
+  --cream: #FAF6F0;
+  --sand: #F0E8DD;
+  --sand-line: #E4D8C8;
+  /* stronger line for boundaries that ARE the only way to perceive an
+     interactive control's shape (e.g. an icon button with no fill
+     difference from its background) — WCAG 1.4.11, 3:1 minimum. */
+  --sand-line-strong: #A38260;
+  --charcoal: #2E2620;
+
+  /* text-safe variants (WCAG AA verified against sand/wash backgrounds — see design.md) */
+  --taupe: #6B5F53;
+  --sage: #456039;
+  --sage-wash: #E4EADD;
+  --mustard: #7F5D20;
+  --mustard-wash: #F5E9D2;
+
+  --bg: var(--cream);
+  --surface: var(--sand);
+  --surface-line: var(--sand-line);
+  --text: var(--charcoal);
+  --text-muted: var(--taupe);
+  --accent: var(--clay);
+  --accent-deep: var(--clay-deep);
+}

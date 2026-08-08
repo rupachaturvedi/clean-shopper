@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Clean Shopper — Product Card Variants</title>
+<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/variants.css">
+</head>
+<body class="variants-body">
+  <header class="variants-header">
+    <p class="eyebrow">Clean Shopper &middot; Product card variants</p>
+    <h1 class="variants-title">Four directions on the same product</h1>
+    <p class="variants-sub">Each explores a different mix of type hierarchy, photo placement, tag treatment, and CTA style — same tokens, same product, different structure.</p>
+  </header>
+
+  <main class="variant-grid">
+
+    <!-- Variant 1: Editorial stack -->
+    <section class="variant-slot">
+      <p class="variant-label">1 &middot; Editorial stack</p>
+      <p class="variant-desc">Name is the dominant element. Verification reads as a quiet caption, not a pill. CTA is a text link, not a button.</p>
+
+      <article class="product-card v1">
+        <div class="v1__image" aria-hidden="true">Product photo</div>
+        <div class="v1__body">
+          <p class="v1__eyebrow">✓ EWG Verified &middot; Unscented</p>
+          <h2 class="v1__name">Meadow &amp; Root<br>Dish Soap</h2>
+          <div class="v1__footer">
+            <a href="#" class="v1__cta">Add to cart <span aria-hidden="true">→</span></a>
+            <span class="v1__price">$8.50</span>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- Variant 2: Side-by-side -->
+    <section class="variant-slot">
+      <p class="variant-label">2 &middot; Side-by-side</p>
+      <p class="variant-desc">Photo moves to a leading square instead of a full-width banner. Tags become a dotted list instead of pills. Price sits up top, near the name.</p>
+
+      <article class="product-card v2">
+        <div class="v2__image" aria-hidden="true">Photo</div>
+        <div class="v2__body">
+          <div class="v2__top">
+            <div>
+              <p class="v2__category">Dish Soap</p>
+              <h2 class="v2__name">Meadow &amp; Root</h2>
+            </div>
+            <span class="v2__price">$8.50</span>
+          </div>
+          <ul class="v2__tags">
+            <li><span class="v2__dot v2__dot--verified"></span>EWG Verified</li>
+            <li><span class="v2__dot v2__dot--neutral"></span>Unscented</li>
+            <li><span class="v2__dot v2__dot--neutral"></span>Plant-based</li>
+          </ul>
+          <div class="v2__footer">
+            <button type="button" class="btn btn-primary v2__cta">Add to cart</button>
+            <button type="button" class="btn-icon" aria-pressed="false" aria-label="Save Meadow & Root Dish Soap to preferences">♡</button>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- Variant 3: Badge on photo -->
+    <section class="variant-slot">
+      <p class="variant-label">3 &middot; Badge on photo</p>
+      <p class="variant-desc">Verification moves onto the image itself, where trust decisions actually happen. Two CTAs of equal weight — Save and Add — instead of one primary action.</p>
+
+      <article class="product-card v3">
+        <div class="v3__image" aria-hidden="true">
+          <span class="badge badge-verified v3__badge">✓ Verified</span>
+          Product photo
+        </div>
+        <div class="v3__body">
+          <p class="v3__category">Dish Soap</p>
+          <h2 class="v3__name">Meadow &amp; Root Dish Soap</h2>
+          <p class="v3__price">$8.50</p>
+          <p class="v3__ingredients">Unscented, plant-based surfactants, no synthetic fragrance</p>
+          <div class="v3__footer">
+            <button type="button" class="btn btn-primary v3__cta">Add to cart</button>
+            <button type="button" class="v3__save">Save</button>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- Variant 4: Minimal row -->
+    <section class="variant-slot">
+      <p class="variant-label">4 &middot; Minimal row</p>
+      <p class="variant-desc">Compact, list-style layout for dense contexts like comparisons or search results. Price leads. No pill badges, no full-width button — just icon actions.</p>
+
+      <article class="product-card v4">
+        <div class="v4__image" aria-hidden="true">Photo</div>
+        <div class="v4__body">
+          <p class="v4__price">$8.50</p>
+          <h2 class="v4__name">Meadow &amp; Root Dish Soap</h2>
+          <p class="v4__meta"><span class="v4__check" aria-hidden="true">✓</span> EWG Verified &middot; Unscented</p>
+        </div>
+        <div class="v4__actions">
+          <button type="button" class="v4__icon-btn v4__icon-btn--add" aria-label="Add Meadow & Root Dish Soap to cart">+</button>
+          <button type="button" class="v4__icon-btn" aria-pressed="false" aria-label="Save Meadow & Root Dish Soap to preferences">♡</button>
+        </div>
+      </article>
+    </section>
+
+  </main>
+
+  <script>
+    document.querySelectorAll('[aria-pressed]').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var pressed = this.getAttribute('aria-pressed') === 'true';
+        this.setAttribute('aria-pressed', String(!pressed));
+        this.textContent = pressed ? '♡' : '♥';
+      });
+    });
+  </script>
+</body>
+</html>

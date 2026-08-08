@@ -1,0 +1,37 @@
+.app-shell {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Dev-only surface switcher — not part of the product itself,
+   just how we jump between Browse and Assistant while building. */
+.dev-nav {
+  display: flex;
+  gap: 4px;
+  padding: 10px 16px;
+  background: var(--charcoal);
+}
+.dev-nav a {
+  font-family: 'Karla', sans-serif;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: rgba(250, 246, 240, 0.65);
+  text-decoration: none;
+  padding: 6px 12px;
+  border-radius: 999px;
+}
+.dev-nav a:hover {
+  color: #fff;
+}
+.dev-nav a.active {
+  background: var(--clay);
+  color: #fff;
+}
+
+.app-main {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
