@@ -11,12 +11,15 @@ export interface ProductTag {
 export interface Product {
   id: string;
   name: string;
+  brand: string;
   category: string;
   price: string;
   /** Overlay badge on the browse card's photo. */
   status: 'verified' | 'caution';
   /** Browse card note line — switches to caution styling when status is 'caution'. */
   note: string;
+  /** Longer 1-3 sentence description, shown on the product detail page. */
+  description: string;
   /** Compact card's dotted tag list. */
   tags: ProductTag[];
   imageUrl: string | null;
@@ -34,10 +37,12 @@ export const CATEGORIES = [
 interface ProductRow {
   slug: string;
   name: string;
+  brand: string;
   category: string;
   price: number;
   status: 'verified' | 'caution';
   note: string;
+  description: string;
   tags: ProductTag[];
   image_url: string | null;
 }
@@ -46,10 +51,12 @@ function rowToProduct(row: ProductRow): Product {
   return {
     id: row.slug,
     name: row.name,
+    brand: row.brand,
     category: row.category,
     price: `$${row.price.toFixed(2)}`,
     status: row.status,
     note: row.note,
+    description: row.description,
     tags: row.tags,
     imageUrl: row.image_url,
   };
@@ -87,7 +94,7 @@ export function useProducts(): UseProductsResult {
 
       const { data, error: queryError } = await supabase
         .from('products')
-        .select('slug, name, category, price, status, note, tags, image_url')
+        .select('slug, name, brand, category, price, status, note, description, tags, image_url')
         .order('category', { ascending: true })
         .order('name', { ascending: true });
 
