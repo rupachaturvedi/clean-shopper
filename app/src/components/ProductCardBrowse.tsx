@@ -49,7 +49,7 @@ export default function ProductCardBrowse({
 }
 
 /** The browse card's Save button is a text pill, not the icon toggle —
- *  it carries equal visual weight to "Add to cart" per design.md. */
+ *  it carries equal visual weight to "Add to cart" per docs/design.md. */
 function SaveToggleText({
   saved,
   onToggle,

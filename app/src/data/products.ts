@@ -62,7 +62,7 @@ interface UseProductsResult {
 }
 
 /**
- * Catalog data lives in Supabase, not a static file — see design.md's
+ * Catalog data lives in Supabase, not a static file — see docs/design.md's
  * "Data" section. This is fake-but-realistic seed data, not the result of
  * live research; the assistant's reasoning is still hand-authored too.
  */
