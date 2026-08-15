@@ -1,6 +1,7 @@
 import { NavLink, Route, Routes, Navigate } from 'react-router-dom';
 import BrowsePage from './pages/BrowsePage';
 import AssistantPage from './pages/AssistantPage';
+import ProductDetailPage from './pages/ProductDetailPage';
 import './App.css';
 
 export default function App() {
@@ -19,6 +20,7 @@ export default function App() {
           <Route path="/" element={<Navigate to="/browse" replace />} />
           <Route path="/browse" element={<BrowsePage />} />
           <Route path="/assistant" element={<AssistantPage />} />
+          <Route path="/product/:slug" element={<ProductDetailPage />} />
         </Routes>
       </main>
     </div>

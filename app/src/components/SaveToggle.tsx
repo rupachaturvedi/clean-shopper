@@ -13,7 +13,10 @@ export default function SaveToggle({ saved, onToggle, label }: SaveToggleProps) 
       className="btn-icon"
       aria-pressed={saved}
       aria-label={saved ? `Remove ${label} from preferences` : `Save ${label} to preferences`}
-      onClick={onToggle}
+      onClick={(e) => {
+        e.stopPropagation();
+        onToggle();
+      }}
     >
       {saved ? '♥' : '♡'}
     </button>
